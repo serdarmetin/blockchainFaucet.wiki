@@ -37,7 +37,7 @@ A tentative schedule is as follows:
 
 Building up a deployment and testing environment (my original environment, Parity, has been discontinued) - 1 month
 
-Developing the smart contract and scripts - 1 month
+Developing the smart contract and the scripts - 1 month
 
 Testing the system for its performance and collecting data - 1 month
 
