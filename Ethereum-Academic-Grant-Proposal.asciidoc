@@ -1,0 +1,50 @@
+# Ethereum Academic Grant Proposal
+
+## Project Abstract
+In this project, we address the problem of fairly distributing heterogeneous resources, according to Dominant Resource Fairness (DRF) distribution scheme. Our solution resides in the second layer, and can be utilised for distributing generic resources. DRF is a generalisation on Max-min Fairness (MF) distribution scheme, while the latter addresses single resource problem, the former extends it to handle multiple, heterogeneous resources (e.g. governance tokens and mev-fairness tokens).
+
+## Objectives
+We aim to develop DRF distribution algorithm as a smart contract (Solidity) and analyse its performance over gas consumption. A successful implementation is expected to actualise the DRF scheme under the block gas limit constraint.
+
+## Outcomes
+Many second layer solutions need a fair distribution scheme in their operations. In two previous studies we contributed MF based solutions for single resource fair distribution. The present project can benefit the Ethereum Ecosystem by enabling a ready solution for resource distribution, to be used as a subroutine in demanding smart contracts.
+
+## Grant Scope
+I will develop smart contracts and test them for their correctness, and gas consumption performance. The expected outputs are:
+
+- A smart contract implementing DRF
+- Test scripts that deploy and run the contract, and collect performance measures
+- Data collected from the tests
+- An academic research paper published in an academic journal or in an academic repository.
+
+The output from the aforementioned projects may serve as a sample, which you may reach from https://github.com/serdarmetin/blockchainFaucet[this repository].
+
+## Project Team
+
+I will work alone in this project.
+
+## Background
+https://www.sciencedirect.com/science/article/abs/pii/S0167739X22000164[Max–min fairness based faucet design for blockchains]
+
+https://www.techrxiv.org/articles/preprint/Quantized_and_Simulated_Max-min_Fairness_in_Blockchain_Ecosystems/19406960[Quantized and Simulated Max-min Fairness in Blockchain Ecosystems]
+
+## Methodology
+I will implement the algorithm, collect data, and write the article down.
+
+## Timeline
+
+A tentative schedule is as follows:
+
+Building up or updating a deployment and testing environment (my original environment, Parity, has been discontinued) - 1 month
+
+Developing the smart contract and scripts - 1 month
+
+Testing the system for its performance and collecting data - 1 month
+
+Writing down the paper - 1 month
+
+
+## Budget
+GBP 20.000
+
+All the budget is for my four months funding.
